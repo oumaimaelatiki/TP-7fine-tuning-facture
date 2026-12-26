@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# Régénérable avec generer_dataset.py
+factures/
+
+# Résultats temporaires (resultats/ est versionné, sauf les checkpoints)
+resultats/checkpoints/
+resultats_essai/
